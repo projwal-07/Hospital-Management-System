@@ -1,0 +1,18 @@
+AppointmentID,PatientID,PatientName,DoctorID,DoctorName,Date,Time,Department,Status,Phone,Email,Notes
+APT001,P001,Prajwal Adhikari,D001,Dr. Aarav Shrestha,2026-05-22,09:00,Cardiology,Scheduled,0452571654,prajwal.adhikari@gmail.com,Initial cardiac consultation.
+APT002,P002,Sita Gurung,D002,Dr. Emily Johnson,2026-05-22,09:30,Neurology,Scheduled,0452571655,sita.gurung@gmail.com,Frequent headache assessment.
+APT003,P003,John Miller,D003,Dr. Li Wei,2026-05-22,10:00,Orthopedics,Completed,0452571656,john.miller@gmail.com,Knee pain follow-up.
+APT004,P004,Mary Thompson,D004,Dr. Fatima Al-Hassan,2026-05-22,10:30,Pediatrics,Scheduled,0452571657,mary.thompson@gmail.com,Child wellness consultation.
+APT005,P005,Wei Zhang,D005,Dr. Kenji Tanaka,2026-05-22,11:00,General Medicine,Scheduled,0452571658,wei.zhang@gmail.com,General health check-up.
+APT006,P006,Aiko Nakamura,D006,Dr. Amara Okafor,2026-05-22,11:30,Dermatology,Scheduled,0452571659,aiko.nakamura@gmail.com,Skin allergy review.
+APT007,P007,Ahmed Ali,D007,Dr. Sofia Martinez,2026-05-22,13:00,ENT,Scheduled,0452571660,ahmed.ali@gmail.com,Ear infection check.
+APT008,P008,Fatima Rahman,D008,Dr. Oliver Smith,2026-05-22,13:30,Dentistry,Scheduled,0452571661,fatima.rahman@gmail.com,Dental cleaning appointment.
+APT009,P009,Kofi Mensah,D009,Dr. Aisha Khan,2026-05-22,14:00,Gynecology,Cancelled,0452571662,kofi.mensah@gmail.com,Cancelled by patient.
+APT010,P010,Amara Nwosu,D010,Dr. Noah Wilson,2026-05-22,14:30,Psychiatry,Scheduled,0452571663,amara.nwosu@gmail.com,Counselling session.
+APT011,P011,Carlos Rodriguez,D001,Dr. Aarav Shrestha,2026-05-23,09:00,Cardiology,Scheduled,0452571664,carlos.rodriguez@gmail.com,Blood pressure review.
+APT012,P012,Sofia Garcia,D006,Dr. Amara Okafor,2026-05-23,09:30,Dermatology,Scheduled,0452571665,sofia.garcia@gmail.com,Routine skin check.
+APT013,P001,Prajwal Adhikari,D001,Dr. Aarav Shrestha,2026-05-22,11:30,Cardiology,Scheduled,0452571654,prajwal.adhikari@gmail.com,normal follow up
+APT014,P001,Prajwal Adhikari,D003,Dr. Li Wei,2026-05-22,11:30,Orthopedics,Scheduled,0452571654,prajwal.adhikari@gmail.com,normal check up
+APT015,P001,Prajwal Adhikari,D001,Dr. Aarav Shrestha,2026-05-22,09:30,Cardiology,Scheduled,0452571654,prajwal.adhikari@gmail.com,NORMAL CHECKUP
+APT016,P001,Prajwal Adhikari,D001,Dr. Aarav Shrestha,2026-05-22,14:00,Cardiology,Scheduled,0452571654,prajwal.adhikari@gmail.com,
+APT017,p001,PRAJWAL ADH,D003,Dr. Li Wei,2026-05-23,13:00,Orthopedics,Scheduled,0000000000,,GENERAL CHECKUP

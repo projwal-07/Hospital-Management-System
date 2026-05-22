@@ -1,0 +1,6 @@
+User,Role,Department,Email,Status,LastLogin
+Admin User,Administrator,Administration,admin@hmshospital.com,Active,"Today, 02:20 PM"
+Dr. Smith,Doctor,Cardiology,dr.smith@hmshospital.com,Active,"Today, 01:15 PM"
+Nurse Rose,Nurse,Nursing,nurse.rose@hmshospital.com,Active,"Yesterday, 06:10 PM"
+Receptionist,Receptionist,Front Office,reception@hmshospital.com,Active,"Today, 09:05 AM"
+Lab Technician,Lab Technician,Laboratory,lab.tech@hmshospital.com,Inactive,18 May 2026

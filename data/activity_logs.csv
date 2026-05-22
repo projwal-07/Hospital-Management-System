@@ -1,0 +1,8 @@
+Type,ID,Action,PerformedBy,DateTime,Details
+Generate,LOG125,Report Generated - Detailed Report,Admin,"Today, 10:35 AM",Date Range: 01 May 2026 - 21 May 2026
+PDF Export,LOG124,Report Exported - PDF,Admin,"Today, 09:15 AM",File: HMS_Report_21_05_2026.pdf
+CSV Export,LOG123,Report Exported - CSV,Admin,"Today, 09:10 AM",File: HMS_Report_21_05_2026.csv
+Update,LOG122,Appointment Updated - Dr. Brown,Reception,"Yesterday, 05:30 PM",Appointment APT002 moved from 09:00 AM to 09:30 AM
+Login,LOG121,Login Activity - Admin,System,"Yesterday, 08:55 AM",Admin signed in from desktop workstation
+Delete,LOG120,Record Deleted - Draft Report,Admin,"20 May, 04:20 PM",Removed temporary report draft from local reports folder
+Backup,LOG119,Backup Created - Reports,System,"20 May, 03:15 PM",Automatic reports backup completed successfully

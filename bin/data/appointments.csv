@@ -1,0 +1,6 @@
+Appointment ID,Patient Name,Doctor Name,Date,Time,Department,Status
+APT001,John Doe,Dr. Smith,2026-05-21,10:30,Cardiology,Completed
+APT002,Mary Jane,Dr. Brown,2026-05-22,11:00,Neurology,Pending
+APT003,Robert William,Dr. Wilson,2026-05-23,11:30,Orthopedics,Cancelled
+APT004,Patricia Davis,Dr. Anderson,2026-05-21,12:00,Pediatrics,Completed
+APT005,Michael Lee,Dr. Taylor,2026-05-24,12:30,Cardiology,Pending

@@ -1,0 +1,6 @@
+ID,Name,Specialization,Experience,Phone,Email,Availability
+D001,Dr. Smith,Cardiology,10,9871112222,smith@hms.com,Yes
+D002,Dr. Brown,Neurology,8,9872223333,brown@hms.com,Yes
+D003,Dr. Wilson,Orthopedics,12,9873334444,wilson@hms.com,No
+D004,Dr. Anderson,Pediatrics,6,9874445555,anderson@hms.com,Yes
+D005,Dr. Taylor,Cardiology,9,9875556666,taylor@hms.com,Yes

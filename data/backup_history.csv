@@ -1,0 +1,8 @@
+Number,BackupName,DateTime,Size,Type,Status
+1,backup_22_05_2026_194438.zip,"22 May 2026, 07:44 PM",1.0 KB,Manual,Completed
+1,backup_22_05_2026_003230.zip,"22 May 2026, 12:32 AM",1.0 KB,Manual,Completed
+1,backup_21_05_2026_143021.zip,"21 May 2026, 02:30 PM",24.8 MB,Auto,Completed
+2,backup_20_05_2026_020000.zip,"20 May 2026, 02:00 AM",24.1 MB,Auto,Completed
+3,backup_19_05_2026_020000.zip,"19 May 2026, 02:00 AM",23.7 MB,Auto,Completed
+4,backup_18_05_2026_020000.zip,"18 May 2026, 02:00 AM",23.5 MB,Auto,Completed
+5,backup_17_05_2026_143012.zip,"17 May 2026, 02:30 PM",23.2 MB,Manual,Completed

@@ -1,0 +1,40 @@
+HMS Reports & Analytics
+Report Type,Appointment Report
+Date Range,01 May 2026 - 21 May 2026
+
+Metric,Value
+Total Patients,16
+Total Doctors,10
+Total Appointments,17
+Completed Appointments,1
+Scheduled Appointments,15
+Cancelled Appointments,1
+
+Department,Appointments
+Cardiology,5
+Neurology,1
+Orthopedics,3
+Pediatrics,1
+General Medicine,1
+
+Doctor,Department,Appointments
+Dr. Aarav Shrestha,Cardiology,5
+Dr. Li Wei,Orthopedics,3
+Dr. Amara Okafor,Dermatology,2
+Dr. Emily Johnson,Neurology,1
+Dr. Fatima Al-Hassan,Pediatrics,1
+Dr. Kenji Tanaka,General Medicine,1
+Dr. Sofia Martinez,ENT,1
+Dr. Oliver Smith,Dentistry,1
+Dr. Aisha Khan,Gynecology,1
+Dr. Noah Wilson,Psychiatry,1
+
+Recent Activity Log
+Type,ID,Action,Performed By,Date & Time,Details
+Generate,LOG125,Report Generated - Detailed Report,Admin,Today, 10:35 AM,Date Range: 01 May 2026 - 21 May 2026
+PDF Export,LOG124,Report Exported - PDF,Admin,Today, 09:15 AM,File: HMS_Report_21_05_2026.pdf
+CSV Export,LOG123,Report Exported - CSV,Admin,Today, 09:10 AM,File: HMS_Report_21_05_2026.csv
+Update,LOG122,Appointment Updated - Dr. Brown,Reception,Yesterday, 05:30 PM,Appointment APT002 moved from 09:00 AM to 09:30 AM
+Login,LOG121,Login Activity - Admin,System,Yesterday, 08:55 AM,Admin signed in from desktop workstation
+Delete,LOG120,Record Deleted - Draft Report,Admin,20 May, 04:20 PM,Removed temporary report draft from local reports folder
+Backup,LOG119,Backup Created - Reports,System,20 May, 03:15 PM,Automatic reports backup completed successfully
